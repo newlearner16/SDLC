@@ -1,0 +1,36 @@
+name: Feature request
+description: Propose a traceable, testable product or engineering change.
+title: "[Feature]: "
+labels:
+  - enhancement
+body:
+  - type: textarea
+    id: outcome
+    attributes:
+      label: User or business outcome
+      description: Who needs this and what outcome should it enable?
+    validations:
+      required: true
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Acceptance criteria
+      description: List observable outcomes, including relevant boundary and failure behavior.
+      placeholder: |
+        - Given ..., when ..., then ...
+    validations:
+      required: true
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope and interfaces
+      description: Identify affected API, UI, data, configuration, or operational interfaces.
+    validations:
+      required: true
+  - type: textarea
+    id: risks
+    attributes:
+      label: Risks and dependencies
+      description: Note compatibility, privacy, security, accessibility, and rollout risks that apply.
+    validations:
+      required: true
